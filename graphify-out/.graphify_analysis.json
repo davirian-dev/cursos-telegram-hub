@@ -1,0 +1,35 @@
+{
+  "communities": {
+    "0": [
+      "coursestelegramhub",
+      "coursestelegramhub_coursestelegramhub",
+      "coursestelegramhub_telegramchannelitem",
+      "ref_react"
+    ],
+    "1": [
+      "vercel",
+      "vercel_headers"
+    ]
+  },
+  "cohesion": {
+    "0": 0.5,
+    "1": 1.0
+  },
+  "gods": [
+    {
+      "id": "coursestelegramhub_telegramchannelitem",
+      "label": "TelegramChannelItem",
+      "degree": 1
+    },
+    {
+      "id": "vercel_headers",
+      "label": "headers",
+      "degree": 1
+    }
+  ],
+  "surprises": [],
+  "tokens": {
+    "input": 0,
+    "output": 0
+  }
+}
